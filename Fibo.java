@@ -5,20 +5,22 @@ public class Fibo {
         Scanner input = new Scanner(System.in);
         System.out.println("Enter a fibonacci number:");
         int n = input.nextInt();
-
-        int p = 0;
-        int i = 1;
-        int count = 2;
+        System.out.println();
+       int x = 0;
+       int y = 1;
+       System.out.println("Fibonacci Series up to  " + n + "  :");
+       int i = 1;
+       while( i <= n){
+        System.out.println(x + " ");
+        int temp = x + y;
+        x = y;
+        y = temp;
+        i++;
         
-        while(count <=n) {
-            int temp = i;
-            i = i + p;
-            p = temp;
 
-            count++;
-        }
-        System.out.println("Here Is your fibo no.." + i);
-
+       }
+       
+        
     //counts number
        int a = input.nextInt();
 

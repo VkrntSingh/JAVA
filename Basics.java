@@ -27,6 +27,17 @@ public class Basics {
       for (int i = 0 ; i <= n ; i++) {
         System.out.println(i);
       }
-      
+
+      int num = 5;
+      while (num <= 50) {
+        System.out.println(num);
+        num++;
+      }
+
+      int s = 1; 
+      do {
+            System.out.println(s);
+            s++;
+      } while(s != 1);
     }
 }

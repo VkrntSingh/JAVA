@@ -35,6 +35,7 @@ public class TypeCasting {
         float f = 5.69f;
         double d = 0.24456;
         double result = (f * b) + (i / c) - (d - s);
+        //float + int - double = double
         System.out.println((f * b) +" " +(i / c) +" "+ (d - s));
         System.out.println(result);
 

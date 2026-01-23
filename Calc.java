@@ -17,7 +17,6 @@ public class Calc {
             System.out.println();
             
             if (op == '+' || op == '-' || op == '*' || op == '/' || op == '%') {
-                
                 //input two numbers 
                 System.out.println("Enter two numbers:");
                 int num1 = input.nextInt();
