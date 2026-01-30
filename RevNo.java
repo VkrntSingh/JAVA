@@ -10,6 +10,7 @@ public class RevNo {
         while(num > 0){
             int rem = num % 10;
             num /= 10;
+            System.out.println(rem);
 
             ans = ans * 10 + rem;
         }
