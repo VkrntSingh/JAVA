@@ -1,11 +1,11 @@
-import java.util.Scanner;
+// import java.util.Scanner;
 
 public class TypeCasting {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
+        //Scanner x = new Scanner(System.in);
         
         //type casting
-        int num = (int)(69.99f);
+        //int num = (int)(69.99f);
         // System.out.println(num);
     
         //automatic type promotion in expression
